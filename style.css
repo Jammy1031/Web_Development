@@ -1,0 +1,59 @@
+body{
+    background:#fff8f0;
+    font-family:Arial, sans-serif;
+}
+
+
+.login-box{
+    max-width:400px;
+    margin-top:120px;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+
+.hero{
+    background:#ff9800;
+    color:white;
+    padding:80px 20px;
+}
+
+
+.about-section{
+    background:white;
+    padding:60px 20px;
+}
+
+
+.payment-box{
+    max-width:500px;
+    margin-top:100px;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+
+.card{
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+
+.btn-warning{
+    background:#ff9800;
+    border:none;
+}
+
+
+.btn-warning:hover{
+    background:#e68900;
+}
